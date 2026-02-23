@@ -5,6 +5,12 @@ framework:
     # Note that the session will be started ONLY if you read or write from it.
     session: true
 
+    serializer:
+        enabled: true
+        enable_attributes: true
+        mapping:
+            paths: ['%kernel.project_dir%/src']
+
     #esi: true
     #fragments: true
 
